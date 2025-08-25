@@ -1,2 +1,0 @@
-﻿Debug\list.obj : warning LNK4042: 对象被多次指定；已忽略多余的指定
-  link-list.vcxproj -> D:\文档\学习\力扣\top-interview-150\link-list\link-list\Debug\link-list.exe
